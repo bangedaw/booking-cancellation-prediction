@@ -1,4 +1,6 @@
-# IF3170 G02 · Nutellabear
+# Booking Cancellation Prediction
+
+IF3170 G02 · Nutellabear
 
 Repositori Tugas Besar 2 IF3170 Inteligensi Artifisial 2026/2027. Proyek ini memprediksi pembatalan pemesanan penginapan (`is_canceled`) dengan lima model yang diimplementasikan dari awal menggunakan NumPy: KNN, pohon keputusan C4.5, regresi logistik, SVM, dan Naive Bayes. Notebook membandingkan model pada data validasi yang sama dan menyediakan pembanding scikit-learn.
 
